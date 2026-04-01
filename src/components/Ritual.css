@@ -1,0 +1,73 @@
+.ritual-section {
+  background: #f2ede6;
+  padding: 80px;
+    font-weight: bold;
+
+}
+
+.ritual-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.ritual-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.ritual-step {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.step-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 300;
+  color: #c4a882;
+  line-height: 1;
+  min-width: 40px;
+}
+
+.step-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 300;
+  color: #1a1714;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 13px;
+  color: #8a7968;
+  line-height: 1.6;
+}
+
+.ritual-visual {
+  height: 500px;
+  background: linear-gradient(160deg, #e8ddd1 0%, #c4a882 100%);
+  border-radius: 60% 40% 50% 50% / 40% 50% 60% 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ritual-visual-inner {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .ritual-section { padding: 48px 24px; }
+  .ritual-grid { grid-template-columns: 1fr; }
+  .ritual-visual { height: 300px; }
+}

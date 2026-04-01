@@ -1,0 +1,25 @@
+.marquee-strip {
+  background: #1a1714;
+  color: #faf8f5;
+  padding: 14px 0;
+  overflow: hidden;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.marquee-inner {
+  display: inline-block;
+  animation: marquee 24s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-dot {
+  color: #c4a882;
+  margin: 0 28px;
+}
