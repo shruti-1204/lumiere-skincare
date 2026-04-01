@@ -1,0 +1,21 @@
+{
+  "name": "GlowCare Skincare",
+  "short_name": "GlowCare",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f8e8ee",
+  "description": "A skincare e-commerce progressive web app",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
